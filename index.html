@@ -24,10 +24,9 @@
 
   <header class="topbar">
     <a class="brand" href="#home">R <span>♡</span></a>
-
     <div class="top-actions">
       <span class="music-label" id="musicLabel">MUSIC OFF</span>
-      <button class="music-btn" id="musicBtn" aria-label="Toggle music">♫</button>
+      <button class="music-btn" id="musicBtn" aria-label="Toggle music" type="button">♫</button>
     </div>
   </header>
 
@@ -49,7 +48,7 @@
           A little universe of memories,<br>
           smiles and things left unsaid.
         </p>
-        <button class="primary-btn" id="enterBtn">
+        <button class="primary-btn" id="enterBtn" type="button">
           Enter your little universe <span>↗</span>
         </button>
         <p class="scroll-hint">A story made with love · 2026</p>
@@ -73,6 +72,7 @@
           <p class="handwritten">So, make yourself comfortable. ♡</p>
           <a class="text-link" href="#gallery">Let's begin ↓</a>
         </div>
+
         <div class="intro-art reveal">
           <div class="intro-image-frame">
             <img src="images/cover.jpg" alt="A special memory">
@@ -93,30 +93,47 @@
         </div>
 
         <div class="photo-grid reveal">
-          <button class="photo-card photo-tall" data-photo="images/photo1.jpg" aria-label="Open photo 1">
-            <img src="images/photo1.jpg" alt="Memory 1">
-            <span>01 · An unforgatable moment</span>
+
+          <button class="photo-card photo-tall" type="button" data-photo="images/image1.jpg" aria-label="Open photo 1">
+            <img src="images/image1.jpg" alt="Memory 1">
+            <span>01 · An unforgettable moment</span>
           </button>
-          <button class="photo-card" data-photo="images/photo2.jpg" aria-label="Open photo 2">
-            <img src="images/photo2.jpg" alt="Memory 2">
+
+          <button class="photo-card" type="button" data-photo="images/image2.jpg" aria-label="Open photo 2">
+            <img src="images/image2.jpg" alt="Memory 2">
             <span>02 · Just because</span>
           </button>
-          <button class="photo-card" data-photo="images/photo3.jpg" aria-label="Open photo 3">
-            <img src="images/photo3.jpg" alt="Memory 3">
+
+          <button class="photo-card" type="button" data-photo="images/image3.jpg" aria-label="Open photo 3">
+            <img src="images/image3.jpg" alt="Memory 3">
             <span>03 · Little happiness</span>
           </button>
-          <button class="photo-card" data-photo="images/photo4.jpg" aria-label="Open photo 4">
-            <img src="images/photo4.jpg" alt="Memory 4">
+
+          <button class="photo-card" type="button" data-photo="images/image4.jpg" aria-label="Open photo 4">
+            <img src="images/image4.jpg" alt="Memory 4">
             <span>04 · A lovely day</span>
           </button>
-          <button class="photo-card photo-wide" data-photo="images/photo5.jpg" aria-label="Open photo 5">
-            <img src="images/photo5.jpg" alt="Memory 5">
+
+          <button class="photo-card photo-wide" type="button" data-photo="images/image5.jpg" aria-label="Open photo 5">
+            <img src="images/image5.jpg" alt="Memory 5">
             <span>05 · One for the heart</span>
           </button>
-          <button class="photo-card" data-photo="images/photo6.jpg" aria-label="Open photo 6">
-            <img src="images/photo6.jpg" alt="Memory 6">
+
+          <button class="photo-card" type="button" data-photo="images/image6.jpg" aria-label="Open photo 6">
+            <img src="images/image6.jpg" alt="Memory 6">
             <span>06 · Pure magic</span>
           </button>
+
+          <button class="photo-card photo-tall" type="button" data-photo="images/image7.jpg" aria-label="Open photo 7">
+            <img src="images/image7.jpg" alt="Memory 7">
+            <span>07 · A beautiful memory</span>
+          </button>
+
+          <button class="photo-card" type="button" data-photo="images/image8.jpg" aria-label="Open photo 8">
+            <img src="images/image8.jpg" alt="Memory 8">
+            <span>08 · Forever favourite</span>
+          </button>
+
         </div>
       </div>
     </section>
@@ -131,9 +148,11 @@
         </div>
 
         <div class="video-grid reveal">
+
           <div class="video-card">
-            <video controls playsinline preload="metadata" poster="images/photo7.jpg">
+            <video controls playsinline preload="metadata" poster="images/image7.jpg">
               <source src="images/video1.mp4" type="video/mp4">
+              Your browser does not support video playback.
             </video>
             <div class="video-caption">
               <span>MEMORY REEL 01</span>
@@ -142,14 +161,16 @@
           </div>
 
           <div class="video-card video-offset">
-            <video controls playsinline preload="metadata" poster="images/photo8.jpg">
+            <video controls playsinline preload="metadata" poster="images/image8.jpg">
               <source src="images/video2.mp4" type="video/mp4">
+              Your browser does not support video playback.
             </video>
             <div class="video-caption">
               <span>MEMORY REEL 02</span>
               <h3>Saved in the heart</h3>
             </div>
           </div>
+
         </div>
       </div>
     </section>
@@ -170,12 +191,14 @@
             <h3>That unexpected smile</h3>
             <p>Some people have a way of making an ordinary day feel different.</p>
           </article>
+
           <article class="timeline-item reveal">
             <span class="timeline-dot">♡</span>
             <p class="timeline-date">THE FUNNY MOMENTS</p>
             <h3>The laughter that stays</h3>
             <p>The random conversations, silly jokes and moments that make no sense to anyone else.</p>
           </article>
+
           <article class="timeline-item reveal">
             <span class="timeline-dot">✧</span>
             <p class="timeline-date">THE LITTLE DETAILS</p>
@@ -197,17 +220,19 @@
         </div>
 
         <div class="envelope-grid">
-          <button class="envelope reveal" data-message="smile">
+          <button class="envelope reveal" type="button" data-message="smile">
             <span class="envelope-icon">✉</span>
             <span>Open when you need a smile</span>
             <small>FOR A LITTLE HAPPINESS</small>
           </button>
-          <button class="envelope reveal" data-message="miss">
+
+          <button class="envelope reveal" type="button" data-message="miss">
             <span class="envelope-icon">✉</span>
             <span>Open when you miss someone</span>
             <small>FOR THE QUIET MOMENTS</small>
           </button>
-          <button class="envelope reveal" data-message="low">
+
+          <button class="envelope reveal" type="button" data-message="low">
             <span class="envelope-icon">✉</span>
             <span>Open when the day feels heavy</span>
             <small>FOR A LITTLE COMFORT</small>
@@ -231,16 +256,19 @@
             <h3>Your smile</h3>
             <p>It has a funny habit of making everything feel a little brighter.</p>
           </article>
+
           <article class="reason-card reveal">
             <span>02</span>
             <h3>Your madness</h3>
             <p>Because life would be suspiciously boring without your silly side.</p>
           </article>
+
           <article class="reason-card reveal">
             <span>03</span>
             <h3>Your heart</h3>
             <p>The kindness and warmth you bring into the lives around you.</p>
           </article>
+
           <article class="reason-card reveal">
             <span>04</span>
             <h3>Simply you</h3>
@@ -258,6 +286,7 @@
             <div class="record-center">♡</div>
           </div>
         </div>
+
         <div class="playlist-copy reveal">
           <p class="eyebrow">CHAPTER 08 · A LITTLE SOUNDTRACK</p>
           <p class="script-text">If this moment had a song...</p>
@@ -266,7 +295,7 @@
             A song for the memories, the smiles,
             and all the lovely little things.
           </p>
-          <button class="primary-btn" id="playSongBtn">Play our song ♫</button>
+          <button class="primary-btn" id="playSongBtn" type="button">Play our song ♫</button>
           <p class="music-note">The music follows you through the story.</p>
         </div>
       </div>
@@ -281,54 +310,59 @@
           <h2>A letter for <em>you.</em></h2>
         </div>
 
-        <article class="## A Little Letter for You, Rosiieee ❤️
-
-Dear Rosiieee,
-
-First of all, HAPPY BIRTHDAY! ❤️
-
-I don't think a simple birthday wish is enough to express how special this day is. So, I wanted to make something a little different for you, something you could look back at whenever you need a smile.
-
-I hope you always remember how precious you are. Your smile, your little habits, your random moments, your laughter, and even the things you don't notice about yourself make you wonderfully unique.
-
-Life won't always be perfect. There will be difficult days, unexpected turns, and moments when things don't go as planned. But I hope you never lose the beautiful person you are. Keep smiling, keep dreaming, keep growing, and never stop being yourself.
-
-I wish you a year filled with beautiful surprises, peaceful days, genuine happiness, countless reasons to smile, and dreams that slowly turn into reality.
-
-And whenever you look back at this little website, I hope it reminds you of one simple thing:
-
-**You deserve all the happiness this world has to offer.**
-
-Enjoy your day, make beautiful memories, eat lots of cake, take a million pictures, and don't forget to smile.
-
-Once again, happiest birthday, Rosiieee! 🎂
-
-With lots of love and warm wishes,
-
-**Someone who wanted to make your day a little more special. SUMEEE❤️**">
+        <article class="letter-card reveal">
           <p class="letter-date">A LITTLE NOTE · JUST FOR ROSIIEEE</p>
+
           <h3>Dear Rosiieee,</h3>
+
+          <p>First of all, HAPPY BIRTHDAY! ❤️</p>
+
           <p>
-            Some people make life a little more colourful
-            without even trying. You are one of those people.
+            I don't think a simple birthday wish is enough to express
+            how special this day is. So, I wanted to make something
+            a little different for you, something you could look back
+            at whenever you need a smile.
           </p>
+
           <p>
-            I hope you never forget how much you matter.
-            I hope you keep chasing the things that make
-            your eyes light up, laughing at the silly things,
-            and finding beauty in the smallest moments.
+            I hope you always remember how precious you are.
+            Your smile, your little habits, your random moments,
+            your laughter, and even the things you don't notice
+            about yourself make you wonderfully unique.
           </p>
+
           <p>
-            You don't have to be perfect, have everything
-            figured out, or make every day amazing.
-            Just keep being wonderfully you.
+            Life won't always be perfect. There will be difficult days,
+            unexpected turns, and moments when things don't go as
+            planned. But I hope you never lose the beautiful person
+            you are. Keep smiling, keep dreaming, keep growing,
+            and never stop being yourself.
           </p>
+
           <p>
-            Here's to another year of adventures,
-            unexpected happiness and memories
-            that deserve their own little place in time.
+            I wish you a year filled with beautiful surprises,
+            peaceful days, genuine happiness, countless reasons
+            to smile, and dreams that slowly turn into reality.
           </p>
-          <p class="letter-sign">With lots of love, ♡</p>
+
+          <p>
+            And whenever you look back at this little website,
+            I hope it reminds you of one simple thing:
+          </p>
+
+          <p><strong>You deserve all the happiness this world has to offer. ❤️</strong></p>
+
+          <p>
+            Enjoy your day, make beautiful memories, eat lots of cake,
+            take a million pictures, and don't forget to smile.
+          </p>
+
+          <p>Once again, happiest birthday, Rosiieee! 🎂</p>
+
+          <p class="letter-sign">
+            With lots of love and warm wishes,<br>
+            SUMEEE ❤️
+          </p>
         </article>
       </div>
     </section>
@@ -345,7 +379,7 @@ With lots of love and warm wishes,
           Take a breath, make a wish<br>
           and get ready for a little celebration.
         </p>
-        <button class="primary-btn" id="celebrateBtn">Make a wish ✨</button>
+        <button class="primary-btn" id="celebrateBtn" type="button">Make a wish ✨</button>
       </div>
     </section>
 
@@ -356,16 +390,19 @@ With lots of love and warm wishes,
         <p class="eyebrow">CHAPTER 11 · TODAY IS YOURS</p>
         <p class="script-text">A day as lovely as you</p>
         <h1>Happy Birthday,<br><em>Rosiieee!</em></h1>
+
         <div class="birthday-photo">
           <img src="images/cover.jpg" alt="Birthday girl">
         </div>
+
         <p class="celebration-message">
           May this year bring you beautiful surprises,
           peaceful days, loud laughter and every little
           thing your heart has been wishing for.
         </p>
+
         <p class="handwritten">Keep shining, birthday girl. ♡</p>
-        <button class="primary-btn" id="lastSurpriseBtn">One last thing...</button>
+        <button class="primary-btn" id="lastSurpriseBtn" type="button">One last thing...</button>
       </div>
     </section>
 
@@ -376,15 +413,17 @@ With lots of love and warm wishes,
         <div class="final-star">✧</div>
         <p class="script-text">And that's not all...</p>
         <h2>Some people<br>are <em>the magic.</em></h2>
+
         <p class="final-message">
           The world is a little more beautiful
           with you in it. Never forget that.
           Keep smiling, keep dreaming,
           and keep being your lovely self.
         </p>
+
         <div class="final-heart">♡</div>
         <p class="handwritten">A little world, made just for you.</p>
-        <button class="outline-btn" id="replayBtn">Relive this little story ↗</button>
+        <button class="outline-btn" id="replayBtn" type="button">Relive this little story ↗</button>
       </div>
     </section>
 
@@ -393,7 +432,7 @@ With lots of love and warm wishes,
   <!-- Envelope message modal -->
   <div class="modal" id="messageModal" aria-hidden="true">
     <div class="modal-card">
-      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close">×</button>
       <span class="modal-flower">✿</span>
       <p class="eyebrow">A LITTLE NOTE FOR YOU</p>
       <h2 id="modalTitle">A little message</h2>
@@ -404,7 +443,7 @@ With lots of love and warm wishes,
 
   <!-- Full-screen photo viewer -->
   <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
     <img id="lightboxImage" src="" alt="Expanded memory">
   </div>
 
