@@ -57,9 +57,10 @@ music.addEventListener("pause", () => {
   updateMusicUI();
 });
 
-// The first click starts the music and enters the story.
 enterBtn.addEventListener("click", async () => {
-  await toggleMusic();
+  if (!musicPlaying) {
+    await toggleMusic();
+  }
 
   document.getElementById("intro").scrollIntoView({
     behavior: "smooth"
@@ -111,23 +112,22 @@ document.querySelectorAll(".reveal").forEach(element => {
 
 // ======================================
 // 4. ENVELOPE MESSAGES
-// EDIT THESE MESSAGES
 // ======================================
 
 const messages = {
   smile: {
     title: "A little reminder to smile ♡",
-    text: "Hey, birthday girl! If you're reading this, here's your reminder that your smile is precious. Don't let one bad day convince you that life isn't beautiful. Go find something silly, laugh a little and remember how amazing you are."
+    text: "Hey, birthday girl! Your smile is one of those little things that makes the world feel brighter. Never let one bad day make you forget how beautiful life can be. Go find something silly, laugh until your cheeks hurt and keep being your wonderful self. You deserve endless reasons to smile! 💗"
   },
 
   miss: {
-    title: "A little note for the quiet moments",
-    text: "Some people are remembered even in the middle of the busiest days. So here's a little reminder that you are appreciated, thought of and celebrated. Sending you a big imaginary hug. ♡"
+    title: "A little note for the quiet moments 💌",
+    text: "Hey Rosiieee! Sending you the biggest virtual hug right now. Some people make ordinary moments feel extraordinary just by being themselves. You are one of those people. Never forget how special, appreciated and loved you are. Here's a little reminder that you deserve all the beautiful things life has to offer. ❤️"
   },
 
   low: {
-    title: "For the days that feel heavy",
-    text: "You don't have to be strong every single moment. Take a breath. Rest if you need to. Tomorrow is another chance, and you deserve patience, kindness and all the time you need. Better days are coming."
+    title: "For the days that feel a little heavy 🌷",
+    text: "Hey, it's okay. You don't have to pretend everything is perfect or be strong every single moment. Take a deep breath, give yourself a little time and remember that one difficult chapter doesn't define your whole story. Be gentle with yourself, keep believing in brighter days and never forget how precious you are. Sending you warmth and a big hug. ♡"
   }
 };
 
